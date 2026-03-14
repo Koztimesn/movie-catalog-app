@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--
+        Main application theme based on Material Design 3.
+        No action bar, because we use our own toolbar in layouts.
+    -->
+    <style name="Theme.UserRegistrationApp" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/owl_pink_200</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorPrimaryContainer">@color/owl_pink_500</item>
+        <item name="colorOnPrimaryContainer">@color/white</item>
+        <item name="colorSecondary">@color/owl_pink_500</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/owl_pink_700</item>
+        <item name="colorOnSecondaryContainer">@color/white</item>
+        <item name="colorTertiary">@color/owl_pink_300</item>
+        <item name="colorSurface">@color/owl_surface</item>
+        <item name="colorSurfaceContainer">@color/owl_surface_variant</item>
+        <item name="colorOnBackground">@color/owl_text</item>
+        <item name="colorOnSurface">@color/owl_text</item>
+        <item name="colorOutline">@color/owl_outline</item>
+        <item name="android:windowBackground">@color/owl_bg</item>
+        <item name="android:statusBarColor">@color/owl_bg</item>
+        <item name="android:navigationBarColor">@color/owl_surface</item>
+        <item name="materialCardViewStyle">@style/Widget.MovieCatalog.CardView</item>
+        <item name="bottomNavigationStyle">@style/Widget.MovieCatalog.BottomNavigationView</item>
+        <item name="toolbarStyle">@style/Widget.MovieCatalog.Toolbar</item>
+    </style>
+
+    <style name="ShapeAppearanceOverlay.MoviePoster" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">10dp</item>
+    </style>
+
+    <style name="ShapeAppearanceOverlay.MoviePosterLarge" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">28dp</item>
+        <item name="cornerSizeTopRight">28dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+
+    <style name="Widget.MovieCatalog.CardView" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/owl_surface_variant</item>
+    </style>
+
+    <style name="Widget.MovieCatalog.BottomNavigationView" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">@drawable/bg_bottom_nav</item>
+        <item name="itemIconTint">@color/bottom_nav_item_colors</item>
+        <item name="itemTextColor">@color/bottom_nav_item_colors</item>
+        <item name="itemRippleColor">@color/owl_pink_500</item>
+    </style>
+
+    <style name="Widget.MovieCatalog.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/owl_bg</item>
+        <item name="titleTextColor">@color/owl_text</item>
+    </style>
+
+    <style name="Widget.MovieCatalog.SearchInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundColor">@color/owl_surface_variant</item>
+        <item name="boxStrokeColor">@color/search_box_stroke</item>
+        <item name="hintTextColor">@color/bottom_nav_item_colors</item>
+        <item name="startIconTint">@color/owl_pink_200</item>
+        <item name="endIconTint">@color/owl_pink_200</item>
+    </style>
+
+    <style name="Widget.MovieCatalog.InfoChip" parent="Widget.Material3.Chip.Assist">
+        <item name="chipBackgroundColor">@color/owl_surface</item>
+        <item name="chipStrokeColor">@color/owl_pink_500</item>
+        <item name="chipStrokeWidth">1dp</item>
+    </style>
+
+    <style name="Widget.MovieCatalog.FavoriteButton" parent="Widget.Material3.Button">
+        <item name="android:textColor">@color/white</item>
+        <item name="backgroundTint">@color/owl_pink_500</item>
+        <item name="iconTint">@color/white</item>
+        <item name="cornerRadius">18dp</item>
+    </style>
+</resources>

@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Каталог фильмов</string>
+    <string name="nav_home">Главная</string>
+    <string name="nav_favorites">Избранное</string>
+    <string name="nav_profile">Профиль</string>
+    <string name="movie_details_title">О фильме</string>
+    <string name="favorites_title">Избранные фильмы</string>
+    <string name="profile_title">О приложении</string>
+    <string name="no_favorites_message">У вас пока нет избранных фильмов.</string>
+    <string name="favorites_empty_title">Пока пусто</string>
+    <string name="add_to_favorites">Добавить в избранное</string>
+    <string name="remove_from_favorites">Удалить из избранного</string>
+    <string name="movie_year_label">Год:</string>
+    <string name="movie_rating_label">Рейтинг:</string>
+    <string name="about_app_title">Каталог фильмов</string>
+    <string name="about_app_description">Это демонстрационное приложение показывает каталог популярных фильмов, позволяет просматривать подробную информацию и управлять списком избранного.</string>
+    <string name="about_developer">Разработчик: Орымбай Эльдар</string>
+    <string name="profile_brand_label">MOVIE CATALOG</string>
+    <string name="profile_developer_label">Автор проекта</string>
+    <string name="movie_year_format">Год: %1$d</string>
+    <string name="movie_rating_value_format">%1$.1f/10</string>
+    <string name="movie_rating_label_value">Рейтинг: %1$.1f</string>
+    <string name="movie_year_label_colon">Год:</string>
+    <string name="movie_rating_label_colon">Рейтинг:</string>
+    <string name="search_movies_hint">Поиск фильмов</string>
+    <string name="movie_description_title">Описание</string>
+    <string name="welcome_label">WELCOME</string>
+    <string name="welcome_description">Смотрите подборку фильмов, открывайте подробную информацию и собирайте свою коллекцию избранного в одном красивом каталоге.</string>
+    <string name="welcome_button">Перейти на главную</string>
+</resources>

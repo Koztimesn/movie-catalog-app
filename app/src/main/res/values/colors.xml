@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="owl_pink_50">#FFF6C1CF</color>
+    <color name="owl_pink_100">#FFF39BB3</color>
+    <color name="owl_pink_200">#FFFF7597</color>
+    <color name="owl_pink_300">#FFFF4F82</color>
+    <color name="owl_pink_400">#FFFF2F75</color>
+    <color name="owl_pink_500">#FFF0266A</color>
+    <color name="owl_pink_600">#FFE10063</color>
+    <color name="owl_pink_700">#FFC60059</color>
+    <color name="owl_pink_800">#FF9E004A</color>
+    <color name="owl_pink_900">#FF6D002F</color>
+
+    <color name="owl_bg">#FF3A2F33</color>
+    <color name="owl_surface">#FF2C2025</color>
+    <color name="owl_surface_variant">#FF46373D</color>
+    <color name="owl_text">#FFF7EEF1</color>
+    <color name="owl_text_muted">#FFD9C4CC</color>
+    <color name="owl_outline">#FF000000</color>
+
+    <color name="purple_200">@color/owl_pink_100</color>
+    <color name="purple_500">@color/owl_pink_500</color>
+    <color name="purple_700">@color/owl_pink_700</color>
+    <color name="teal_200">@color/owl_pink_200</color>
+    <color name="teal_700">@color/owl_pink_400</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
